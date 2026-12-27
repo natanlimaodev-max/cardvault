@@ -5,8 +5,6 @@ App de coleção de cartas TCG para iOS e Android (Expo), sem login.
 - **app/** — o aplicativo (Expo + TypeScript + Expo Router + SQLite)
 - **backend/** — API pequena (Cloudflare Worker) que identifica a carta usando uma LLM com visão via OpenRouter
 
-> Este código foi escrito sem poder instalar pacotes (o ambiente onde foi criado não tem acesso ao npm). Rode os passos abaixo e, se algo der erro, me mande a mensagem.
-
 ## O que já funciona
 
 | Tela | O que faz |
