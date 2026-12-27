@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "CardVault",
+    "slug": "cardvault",
+    "scheme": "cardvault",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101114",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cardvault.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "A câmera é usada para escanear e identificar suas cartas."
+      }
+    },
+    "android": {
+      "package": "com.cardvault.app",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "A câmera é usada para escanear e identificar suas cartas."
+        }
+      ]
+    ]
+  }
+}

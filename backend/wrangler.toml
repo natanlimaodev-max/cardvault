@@ -1,0 +1,10 @@
+name = "cardvault-api"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+
+[vars]
+# Qualquer modelo da OpenRouter que aceite imagem E structured outputs.
+# Lista filtrada: https://openrouter.ai/models?input_modalities=image&supported_parameters=structured_outputs
+OPENROUTER_MODEL = "google/gemini-2.5-flash"
+
+# A chave NÃO fica aqui. Rode:  npx wrangler secret put OPENROUTER_API_KEY
